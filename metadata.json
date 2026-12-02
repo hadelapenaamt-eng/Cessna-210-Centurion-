@@ -1,0 +1,6 @@
+{
+  "name": "1960 Cessna 210 Centurion — Weight & Balance Simulator",
+  "description": "Interactive aircraft weight and balance engineering simulator for the original 1960 Cessna 210 Centurion (TCDS 3A21) with synchronized 3D/2D attitude response, drag-and-drop station loading, and real-time CG envelope analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

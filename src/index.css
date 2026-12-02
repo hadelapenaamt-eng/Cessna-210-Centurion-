@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Outfit', system-ui, sans-serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    color-scheme: light;
+    background-color: #ffffff;
+    color: #263746;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Modern Engineering range sliders */
+input[type='range'].avi-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 9999px;
+  background: #e9edf0;
+  outline: none;
+}
+
+input[type='range'].avi-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 17px;
+  height: 17px;
+  border-radius: 5px;
+  background: #ff7900;
+  border: 2px solid #ffffff;
+  box-shadow: 0 1px 3px rgba(38, 55, 70, 0.25);
+  cursor: pointer;
+  transition: transform 0.15s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.15s ease;
+}
+
+input[type='range'].avi-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.12);
+  background: #ffa64d;
+}
+
+input[type='range'].avi-slider::-moz-range-thumb {
+  width: 17px;
+  height: 17px;
+  border-radius: 5px;
+  background: #ff7900;
+  border: 2px solid #ffffff;
+  box-shadow: 0 1px 3px rgba(38, 55, 70, 0.25);
+  cursor: pointer;
+}
+
